@@ -164,6 +164,7 @@ Claude Skills 是可复用的指令包，教会 AI Agent 如何处理特定类�
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - 生成有创意的域名想法并检查多个 TLD（包括 .com、.io、.dev 和 .ai）的可用性。
 - [Internal Comms](./internal-comms/) - 帮助撰写内部通讯，包括 3P 更新、公司通讯、FAQ、状态报告和项目更新，使用公司专有格式。
 - [Lead Research Assistant](./lead-research-assistant/) - 通过分析你的产品、搜索目标公司并提供可执行的外联策略，识别和筛选高质量的潜在客户。
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - GTM skills for Claude, ChatGPT and Cursor: build B2B prospect lists, enrich and verify contacts, research accounts and keep CRM records clean.
 
 ### 通信与写作
 
